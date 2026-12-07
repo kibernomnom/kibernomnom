@@ -13,7 +13,7 @@ I build full-stack web systems, automation bots, and security tooling—shipping
 - 🛡️ **Security & Infra:** Web/API security auditing, automated recon tooling, Linux/NixOS administration, VPS & Nginx hardening.
 - ⚡ **Building:** Custom web apps, Telegram & LLM-powered bots, uptime/security monitoring services, and voice/outreach pipelines.
 - 🧰 **Core Stack:** Python (`FastAPI`, `aiohttp`, `aiogram`), PostgreSQL, SQLite, Linux (NixOS), Bash, Nginx, Docker, Git, HTML/CSS/JS, Burp Suite, Nmap, ffuf, nuclei.
-- 🎓 **Academic Track:** Computer Engineering track targeting **Politecnico di Milano**.
+
 
 ### 🎧 Now Playing
 
