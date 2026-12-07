@@ -1,6 +1,6 @@
 ### Hey there! 👋 I'm Alexander
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full-Stack+Python+%26+AI+Builder;Web+%26+API+Security+Researcher;Linux+%2F+NixOS+Enthusiast;Targeting+Politecnico+di+Milano&font=Fira+Code&size=20&pause=1000&color=147EFB)
+![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full-Stack+Python+%26+AI+Builder;Web+%26+API+Security+Researcher;Linux+%2F+NixOS+Enthusiast&font=Fira+Code&size=20&pause=1000&color=147EFB)
 
 <p align="left">
   <a href="https://t.me/KiberNom"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
